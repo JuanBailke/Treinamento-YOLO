@@ -1,0 +1,4 @@
+datasets/images/*
+datasets/coco128/*
+
+.idea
